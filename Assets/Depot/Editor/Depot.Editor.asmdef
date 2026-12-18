@@ -1,0 +1,15 @@
+{
+    "name": "Depot.Editor",
+    "rootNamespace": "Depot",
+    "references": [
+        "Depot.Client",
+        "Depot.Simulation",
+        "Depot.Checks",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "allowUnsafeCode": false
+}

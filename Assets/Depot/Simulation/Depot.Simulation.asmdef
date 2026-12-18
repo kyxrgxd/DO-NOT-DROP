@@ -1,0 +1,11 @@
+{
+    "name": "Depot.Simulation",
+    "rootNamespace": "Depot",
+    "references": [
+        "Unity.Entities",
+        "Unity.Burst",
+        "Unity.Collections"
+    ],
+    "includePlatforms": [],
+    "allowUnsafeCode": true
+}

@@ -169,3 +169,8 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Ship the small runtime images, OFL fonts and README art in GitHub source archives.
+Assets/Depot/**/*.png -filter -merge -diff -text
+Assets/Depot/**/*.ttf -filter -merge -diff -text
+docs/shots/*.png -filter -merge -diff -text

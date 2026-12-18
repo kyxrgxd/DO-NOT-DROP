@@ -1,0 +1,11 @@
+{
+    "name": "Depot.Checks",
+    "rootNamespace": "Depot",
+    "references": [
+        "Depot.Simulation"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "allowUnsafeCode": false
+}

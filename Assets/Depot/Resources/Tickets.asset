@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be89172d4b0d46a4964cd457d0f2c56b, type: 3}
+  m_Name: Tickets
+  m_EditorClassIdentifier: Depot.Client::Depot.TicketCatalog
+  tickets:
+  - contract: 0
+    location: "МЕТРО"
+    title: "Ночная выдача"
+    instructions: "Верните багаж к стойке 00. Целая колба стоит\nдвух мест. Разобьёте — придётся идти ещё раз."
+    controls: "E   Взять или сдать      G   Бросить      Пробел   Ловить"
+    quotaLabel: "МЕСТ В ВАГОНЕ"
+  - contract: 1
+    location: "ДОМ 23"
+    title: "Обратный вызов"
+    instructions: "Ответьте в комнате 04. Сообщите код напарнику\nили наберите его сами на втором телефоне."
+    controls: "1 – 4   Набор       TAB   Записка       V   Связь у трубки"
+    quotaLabel: "ВЫДАТЬ ВЕЩЕЙ"
+  - contract: 2
+    location: "БОЛЬНИЦА"
+    title: "Живой багаж"
+    instructions: "Вместе с багажом принесите чёрный ящик.\nОн просыпается от бега. Качайте его на ходу."
+    controls: "Держите R, чтобы укачать       E   Передать"
+    quotaLabel: "ВЫДАТЬ ВЕЩЕЙ"
+  - contract: 3
+    location: "ДЕПО"
+    title: "Обратный рейс"
+    instructions: "Включите семафоры 03 и 12. Несите чемодан\nиз 15 в 00. Стрелка по пути решит судьбу рейса."
+    controls: "E   Рычаг         F   Спрятать свет от Фонарщика"
+    quotaLabel: "ВЫДАТЬ ВЕЩЕЙ"
+  - contract: 4
+    location: "ПРИЧАЛ"
+    title: "Переправа"
+    instructions: "Гудком ведите утят к поезду. Для мятного\nоткройте шлюз. В прилив замрите."
+    controls: "Q   Позвать         TAB   Где утята         E   Штурвал"
+    quotaLabel: "НА ПЕРЕПРАВУ"
+  - contract: 5
+    location: "КИНОТЕАТР"
+    title: "Засветка"
+    instructions: "В темноте отнесите плёнку из 04 в проектор 15.\nПотом проявите два кадра светом фонаря."
+    controls: "F   Фонарь        E   Катушка        TAB   Экраны"
+    quotaLabel: "ВСЕГО КАДРОВ"

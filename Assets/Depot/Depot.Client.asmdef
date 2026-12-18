@@ -1,0 +1,12 @@
+{
+    "name": "Depot.Client",
+    "rootNamespace": "Depot",
+    "references": [
+        "Depot.Simulation",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [],
+    "allowUnsafeCode": false
+}
